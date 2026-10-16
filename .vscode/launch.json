@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Binary_Conversion",
+            "request": "launch",
+            "mainClass": "Binary_Conversion",
+            "projectName": "Codeforce_dcd38004"
+        },
+        {
+            "type": "java",
             "name": "Reverse",
             "request": "launch",
             "mainClass": "Reverse",
